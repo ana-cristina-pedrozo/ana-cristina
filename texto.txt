@@ -1,0 +1,21 @@
+Site Agência de Desenvolvimento
+
+Nome: WebTOMATE
+
+Barra de Navegação
+	Home
+	Missão
+	Localização
+	Entre em Contato
+
+Criação
+Quando começamos a criar o seu site nos preocupamos com alguns itens importantes como a objetividade que o usuário encontrará durante a navegação, cuidado com a ortografia, reconhecer o público alvo e a qualidade disponibilizada.
+
+Desenvolvimento
+Ao elaborar os conteúdos e fazer a triagem das imagens temos sempre a preocupação de fazer uma pesquisa com os usuários que irão utilizar os serviços disponibilizados pelo seu site, estabelecendo assim uma relação de confiabilidade.
+
+Prototipagem
+Nesta parte do projeto será realizado um protótipo do site para testar as funcionalidades necessárias. Desta maneira será possível visualizar como será a interação do usuário com seu site ajustando os pontos que ainda não estão adequados.
+
+Finalização
+Enfim com o site pronto, testado e aprovado será o momento de colocá-lo no ar para validação. Ainda será necessário fazer testes relacionados com a interação com o usuário e a manipulação do banco de dados, resolvendo pequenos problemas.
